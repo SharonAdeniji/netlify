@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVASCRIPT CLASS</title>
+    <link rel="stylesheet" href="jsclass2.css">
+</head>
+<body>
+    <div id="box"> 
+        <h1 style="text-align:center ;"> GRADING SYSTEM</h1>
+        <input type="text" placeholder="Enter score" style="height:9vh;" id="scoreInput">
+        <button
+         style="background-color: brown; color: white; padding: 20px; border-radius: 10px "onclick="grade()" >GRADE</button>
+        <p id="result" style="font-size: 50px; text-align:center"></p>
+        
+    </div>
+   
+    <script>
+        var name = "Shaza";
+        // alert("name");
+        var age = 61
+
+        
+        function grade () {
+            var scores = scoreInput.value;
+            if ( scores==""){
+                result.innerText ="Input Your score 👆👆👆👎🙄"
+             result.style.color = "black"
+            }
+            else if (scores <= 39){
+              result.innerText ="omo you failed ooo 😒"
+             result.style.color = "red"
+             } 
+        
+             else if (scores <= 49){
+              result.innerText = "FAIR 🥱"
+              result.style.color = "yellow"   
+             }
+              else if ( scores <= 60){
+            result.innerText = "GOOD 🤔 "
+            result.style.color = "green"
+             }
+             else if (scores <=75 ){
+                result.innerText = "VERY GOOD 😃"
+                result.style.color = "blue"
+             }
+             else if (scores<=100){
+                result.innerText = "EXCELLENT 🤗😎👌👊"
+                result.style.color = "purple"
+             }
+             else {
+                result.innerText = "InValid Value 😶🤨" 
+                result.style.color = "orange"
+             }
+        
+    }
+
+        //  if (age==18){
+        //     alert("you are now an adult")
+        //  } else if (age < 18){
+        //     alert( "you are still a child")
+        //  } else if ( age > 18){
+        //     alert( "Na adult you be! Twale!!")
+        //  } else{
+        //     alert(" so pe o ti lo")
+        //  }
+        // 18 = you are now an adult
+        // var score = 99
+        // if (name == "sharon"){
+            // alert("you are correct")
+        // } else{
+            // alert("you are not correct")
+        // }
+    </script>
+</body>
+</html>
